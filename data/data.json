@@ -1,0 +1,60 @@
+{
+    "locations": {
+        "New York": {
+            "name": "New York",
+            "city": "New York",
+            "lat": 40.7128,
+            "lng": -74.006
+        },
+        "London": {
+            "name": "London",
+            "city": "London",
+            "lat": 51.5074,
+            "lng": -0.1278
+        },
+        "Tokyo": {
+            "name": "Tokyo",
+            "lat": 35.6762,
+            "lng": 139.6503
+        }
+    },
+    "default_location": "New York",
+    "settings": {
+        "unit": "C",
+        "cache_duration": 3600
+    },
+    "cache": {
+        "New York": {
+            "location": "New York",
+            "coordinates": {
+                "lat": 40.71427,
+                "lng": -74.00597
+            },
+            "current": {
+                "temperature": 7.9,
+                "temperature_unit": "C",
+                "humidity": 49,
+                "wind_speed": 17.6,
+                "description": "Clear",
+                "is_day": 1
+            },
+            "timestamp": 1777808913.0330763
+        },
+        "Tokyo": {
+            "location": "Tokyo",
+            "coordinates": {
+                "lat": 35.6895,
+                "lng": 139.69171
+            },
+            "current": {
+                "temperature": 65.3,
+                "temperature_unit": "F",
+                "humidity": 81,
+                "wind_speed": 13.0,
+                "description": "Partly Cloudy",
+                "is_day": 0
+            },
+            "timestamp": 1777808954.3394299
+        }
+    }
+}
